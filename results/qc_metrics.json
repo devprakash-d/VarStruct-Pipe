@@ -1,0 +1,67 @@
+{
+  "input_vcf": "data/sample_clinical.vcf",
+  "thresholds": {
+    "min_qual": 30.0,
+    "min_dp": 10
+  },
+  "counts": {
+    "raw_vcf_records": 28,
+    "total_raw_alleles": 29,
+    "multi_allelic_records": 1,
+    "qc_passed_records": 23,
+    "qc_passed_alleles": 24,
+    "qc_failed_records": 5
+  },
+  "dropped_records": [
+    {
+      "chrom": "chr7",
+      "pos": 55156600,
+      "ref": "A",
+      "alt": "G",
+      "qual": 18.4,
+      "dp": 42,
+      "original_filter": "LowQual",
+      "fail_reason": "QUAL_BELOW_THRESHOLD"
+    },
+    {
+      "chrom": "chr14",
+      "pos": 23428500,
+      "ref": "G",
+      "alt": "T",
+      "qual": 84.2,
+      "dp": 6,
+      "original_filter": "PASS",
+      "fail_reason": "DP_BELOW_THRESHOLD"
+    },
+    {
+      "chrom": "chr17",
+      "pos": 7674910,
+      "ref": "A",
+      "alt": "C",
+      "qual": 29.9,
+      "dp": 32,
+      "original_filter": "LowQual",
+      "fail_reason": "QUAL_BELOW_THRESHOLD"
+    },
+    {
+      "chrom": "chr17",
+      "pos": 7675200,
+      "ref": "T",
+      "alt": "A",
+      "qual": 11.2,
+      "dp": 4,
+      "original_filter": "LowQual",
+      "fail_reason": "QUAL_AND_DP_BELOW_THRESHOLD"
+    },
+    {
+      "chrom": "chr17",
+      "pos": 43093100,
+      "ref": "C",
+      "alt": "T",
+      "qual": 45.0,
+      "dp": 9,
+      "original_filter": "PASS",
+      "fail_reason": "DP_BELOW_THRESHOLD"
+    }
+  ]
+}
