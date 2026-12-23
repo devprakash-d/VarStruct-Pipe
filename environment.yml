@@ -1,0 +1,10 @@
+name: varstruct-pipe
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - biopython
+  - requests
+  - pymol-open-source
+  - nextflow>=23.04

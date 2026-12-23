@@ -332,7 +332,7 @@ def main():
             proc = subprocess.run(
                 [
                     sys.executable,
-                    "scripts/render_3d.py",
+                    os.path.join(os.path.dirname(os.path.abspath(__file__)), "render_3d.py"),
                     "--structure", r["structure_file"],
                     "--chain", r["chain_id"],
                     "--resnum", str(r["mapped_resnum"]),

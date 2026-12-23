@@ -4,3 +4,4 @@ __pycache__/
 work/
 *.pyc
 results/structures/
+results_nf/
