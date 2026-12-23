@@ -1,0 +1,42 @@
+{
+  "overall_status": "PASS",
+  "passed_checks": 7,
+  "total_checks": 7,
+  "checks": [
+    {
+      "check": "schema_and_foreign_keys",
+      "status": "PASS",
+      "detail": "tables=4/4, fk_violations=0"
+    },
+    {
+      "check": "artifact_rejection_and_qc_counts",
+      "status": "PASS",
+      "detail": "rejected=5/5 artifacts, passed_alleles=24/24"
+    },
+    {
+      "check": "multiallelic_splitting",
+      "status": "PASS",
+      "detail": "captured=2/2 split alleles (chr17:7673802:C:T, chr17:7673802:C:G)"
+    },
+    {
+      "check": "pathogenic_control_capture",
+      "status": "PASS",
+      "detail": "shortlisted=10/10, 3d_mapped=10/10"
+    },
+    {
+      "check": "gnomad_sas_common_benign_filter",
+      "status": "PASS",
+      "detail": "excluded_from_3d=4/4 common polymorphisms"
+    },
+    {
+      "check": "vus_human_in_the_loop_guardrail",
+      "status": "PASS",
+      "detail": "flagged_needs_review=8/8 VUS"
+    },
+    {
+      "check": "structural_integrity_and_renders",
+      "status": "PASS",
+      "detail": "disordered_control_flagged=True, rsa_errors=0, verified_pngs=6/6"
+    }
+  ]
+}
