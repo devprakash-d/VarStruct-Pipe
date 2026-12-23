@@ -1,0 +1,25 @@
+variant_key	gene	hgvsp	uniprot_id	protein_pos	consequence	gnomad_sas_af	shortlisted_for_3d	sift_prediction	polyphen_prediction	clinvar_significance	pubmed_count
+chr7:55161562:G:A	EGFR	p.Arg521Lys	P00533	521	missense_variant	0.3564	False	tolerated_low_confidence	benign	Skipped (common/non-missense)	0
+chr7:55174023:G:T	EGFR	p.Ala722Ser	P00533	722	missense_variant	0.0	True	deleterious_low_confidence	possibly_damaging	Uncertain significance	0
+chr7:55181344:G:A	EGFR	p.Gly779Ser	P00533	779	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Uncertain significance	0
+chr7:55181378:C:T	EGFR	p.Thr790Met	P00533	790	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Uncertain significance	5
+chr7:55191822:T:G	EGFR	p.Leu858Arg	P00533	858	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	drug response	5
+chr14:23417295:C:A	MYH7	p.Lys1459Asn	P12883	1459	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Likely benign	0
+chr14:23422292:G:A	MYH7	p.Arg1045Cys	P12883	1045	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Conflicting classifications of pathogenicity	0
+chr14:23424875:C:T	MYH7	p.Arg858His	P12883	858	missense_variant	0.0	True	deleterious_low_confidence	benign	Conflicting classifications of pathogenicity	0
+chr14:23429005:G:A	MYH7	p.Arg453Cys	P12883	453	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Conflicting classifications of pathogenicity	5
+chr14:23429040:G:A	MYH7	p.Thr441Met	P12883	441	missense_variant	0.000207	True	tolerated_low_confidence	benign	Benign	0
+chr14:23429278:C:T	MYH7	p.Arg403Gln	P12883	403	missense_variant	0.0	True	deleterious_low_confidence	probably_damaging	Pathogenic	5
+chr17:7673802:C:T	TP53	p.Arg273His	P04637	273	missense_variant	0.0	True	tolerated		Pathogenic	5
+chr17:7673802:C:G	TP53	p.Arg273Pro	P04637	273	missense_variant	0.0	True	deleterious		Pathogenic/Likely pathogenic	3
+chr17:7674220:C:T	TP53	p.Arg248Gln	P04637	248	missense_variant	0.0	True	deleterious		Pathogenic	5
+chr17:7674859:C:A	TP53	p.Glu224Asp	P04637	224	missense_variant,splice_region_variant	0.0	True	deleterious		Uncertain significance	1
+chr17:7675088:C:T	TP53	p.Arg175His	P04637	175	missense_variant	0.0	True	tolerated		Pathogenic	5
+chr17:7676154:G:C	TP53	p.Pro72Arg	P04637	72	missense_variant	0.5231	False	tolerated	benign	Skipped (common/non-missense)	0
+chr17:7676224:C:G	TP53	p.Asp49His	P04637	49	missense_variant	0.0	True	tolerated	possibly_damaging	Uncertain significance	3
+chr17:43063903:G:A	BRCA1	p.Ala1708Val	P38398	1708	missense_variant	0.0	True	deleterious	benign	Uncertain significance	1
+chr17:43063931:G:A	BRCA1	p.Arg1699Trp	P38398	1699	missense_variant	0.0	True	deleterious	possibly_damaging	Pathogenic	5
+chr17:43092418:T:C	BRCA1	p.Glu1038Gly	P38398	1038	missense_variant	0.4921	False	tolerated	possibly_damaging	Skipped (common/non-missense)	0
+chr17:43092919:G:A	BRCA1	p.Pro871Leu	P38398	871	missense_variant	0.5224	False	tolerated	benign	Skipped (common/non-missense)	0
+chr17:43099787:A:G	BRCA1	p.Tyr179His	P38398	179	missense_variant	0.0	True	deleterious	possibly_damaging	Uncertain significance	0
+chr17:43106487:A:C	BRCA1	p.Cys61Gly	P38398	61	missense_variant	0.0	True	deleterious	benign	Likely pathogenic	5
