@@ -35,7 +35,7 @@ flowchart LR
 
 | EGFR p.Leu858Arg (PDB 8A27, 1.07 Å) | MYH7 p.Arg453Cys (PDB 4PA0, 2.25 Å) | TP53 p.Arg273His (PDB 3D06, 1.20 Å) |
 | :---: | :---: | :---: |
-| [results/renders/EGFR_p_Leu858Arg_8A27.png] | [results/renders/MYH7_p_Arg453Cys_4PA0.png] | [results/renders/TP53_p_Arg273His_3D06.png] |
+| <img src="results/renders/EGFR_p_Leu858Arg_8A27.png" width="260" alt="EGFR p.Leu858Arg"> | <img src="results/renders/MYH7_p_Arg453Cys_4PA0.png" width="260" alt="MYH7 p.Arg453Cys"> | <img src="results/renders/TP53_p_Arg273His_3D06.png" width="260" alt="TP53 p.Arg273His"> |
 | Buried (RSA 0.169) · 5.12 Å to inhibitor KY9 | Motor domain beta-sheet core (RSA 0.302) | DNA-binding pocket · 12.61 Å to structural ZN |
 
 ## Key Engineering & Clinical Design Decisions
