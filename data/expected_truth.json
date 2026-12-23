@@ -1,0 +1,59 @@
+{
+  "benchmark_version": "1.1",
+  "genome_build": "GRCh38",
+  "vcf_file": "data/sample_clinical.vcf",
+  "structure_strategy": "RCSB_PDB_PRIMARY_SWISSMODEL_FALLBACK",
+  "qc_thresholds": {
+    "min_qual": 30.0,
+    "min_dp": 10
+  },
+  "expected_counts": {
+    "raw_vcf_records": 28,
+    "normalized_alleles_total": 29,
+    "qc_passed_records": 23,
+    "qc_passed_alleles": 24,
+    "qc_failed_records": 5,
+    "multi_allelic_records": 1,
+    "pathogenic_controls": 10,
+    "benign_controls": 6,
+    "vus_candidates": 8,
+    "low_quality_artifacts": 5
+  },
+  "genes": {
+    "EGFR": {"chrom": "chr7", "strand": "+", "uniprot": "P00533", "mane_transcript": "NM_005228.5"},
+    "MYH7": {"chrom": "chr14", "strand": "-", "uniprot": "P12883", "mane_transcript": "NM_000257.4"},
+    "TP53": {"chrom": "chr17", "strand": "-", "uniprot": "P04637", "mane_transcript": "NM_000546.6"},
+    "BRCA1": {"chrom": "chr17", "strand": "-", "uniprot": "P38398", "mane_transcript": "NM_007294.4"}
+  },
+  "variants": [
+    {"variant_key": "chr7:55156600:A:G", "gene": "EGFR", "hgvs_p": null, "rsid": null, "truth_category": "ARTIFACT", "expected_qc_pass": false, "qc_fail_reason": "QUAL_BELOW_30", "expected_review_status": "FILTERED_OUT"},
+    {"variant_key": "chr7:55161562:G:A", "gene": "EGFR", "hgvs_p": "p.Arg521Lys", "rsid": "rs2227983", "truth_category": "BENIGN", "expected_qc_pass": true, "expected_rare_sas": false, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr7:55174023:G:T", "gene": "EGFR", "hgvs_p": "p.Ala722Ser", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr7:55181344:G:A", "gene": "EGFR", "hgvs_p": "p.Gly779Ser", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr7:55181378:C:T", "gene": "EGFR", "hgvs_p": "p.Thr790Met", "rsid": "rs121434569", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr7:55191822:T:G", "gene": "EGFR", "hgvs_p": "p.Leu858Arg", "rsid": "rs121434568", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr14:23417295:C:A", "gene": "MYH7", "hgvs_p": "p.Lys1459Asn", "rsid": "rs201307101", "truth_category": "LIKELY_BENIGN", "expected_qc_pass": true, "expected_rare_sas": true, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr14:23422292:G:A", "gene": "MYH7", "hgvs_p": "p.Arg1045Cys", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr14:23424875:C:T", "gene": "MYH7", "hgvs_p": "p.Arg858His", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr14:23428500:G:T", "gene": "MYH7", "hgvs_p": null, "rsid": null, "truth_category": "ARTIFACT", "expected_qc_pass": false, "qc_fail_reason": "DP_BELOW_10", "expected_review_status": "FILTERED_OUT"},
+    {"variant_key": "chr14:23429005:G:A", "gene": "MYH7", "hgvs_p": "p.Arg453Cys", "rsid": "rs121913625", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr14:23429040:G:A", "gene": "MYH7", "hgvs_p": "p.Thr441Met", "rsid": null, "truth_category": "BENIGN", "expected_qc_pass": true, "expected_rare_sas": true, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr14:23429278:C:T", "gene": "MYH7", "hgvs_p": "p.Arg403Gln", "rsid": "rs121913624", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:7673802:C:T", "gene": "TP53", "hgvs_p": "p.Arg273His", "rsid": "rs28934576", "truth_category": "PATHOGENIC", "from_multiallelic": true, "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:7673802:C:G", "gene": "TP53", "hgvs_p": "p.Arg273Pro", "rsid": "rs28934576", "truth_category": "PATHOGENIC", "from_multiallelic": true, "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:7674220:C:T", "gene": "TP53", "hgvs_p": "p.Arg248Gln", "rsid": "rs11540652", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:7674859:C:A", "gene": "TP53", "hgvs_p": "p.Glu224Asp", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr17:7674910:A:C", "gene": "TP53", "hgvs_p": null, "rsid": null, "truth_category": "ARTIFACT", "expected_qc_pass": false, "qc_fail_reason": "QUAL_BOUNDARY_BELOW_30", "expected_review_status": "FILTERED_OUT"},
+    {"variant_key": "chr17:7675088:C:T", "gene": "TP53", "hgvs_p": "p.Arg175His", "rsid": "rs28934578", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:7675200:T:A", "gene": "TP53", "hgvs_p": null, "rsid": null, "truth_category": "ARTIFACT", "expected_qc_pass": false, "qc_fail_reason": "QUAL_AND_DP_BELOW_THRESHOLD", "expected_review_status": "FILTERED_OUT"},
+    {"variant_key": "chr17:7676154:G:C", "gene": "TP53", "hgvs_p": "p.Pro72Arg", "rsid": "rs1042522", "truth_category": "BENIGN", "expected_qc_pass": true, "expected_rare_sas": false, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr17:7676224:C:G", "gene": "TP53", "hgvs_p": "p.Asp49His", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "qc_boundary_pass_test": true, "expected_rare_sas": true, "expected_experimental_coverage": false, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr17:43063903:G:A", "gene": "BRCA1", "hgvs_p": "p.Ala1708Val", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr17:43063931:G:A", "gene": "BRCA1", "hgvs_p": "p.Arg1699Trp", "rsid": "rs55770810", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"},
+    {"variant_key": "chr17:43092418:T:C", "gene": "BRCA1", "hgvs_p": "p.Glu1038Gly", "rsid": "rs16941", "truth_category": "BENIGN", "expected_qc_pass": true, "expected_rare_sas": false, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr17:43092919:G:A", "gene": "BRCA1", "hgvs_p": "p.Pro871Leu", "rsid": "rs799917", "truth_category": "BENIGN", "expected_qc_pass": true, "expected_rare_sas": false, "expected_review_status": "BENIGN_CONTROL"},
+    {"variant_key": "chr17:43093100:C:T", "gene": "BRCA1", "hgvs_p": null, "rsid": null, "truth_category": "ARTIFACT", "expected_qc_pass": false, "qc_fail_reason": "DP_BOUNDARY_BELOW_10", "expected_review_status": "FILTERED_OUT"},
+    {"variant_key": "chr17:43099787:A:G", "gene": "BRCA1", "hgvs_p": "p.Tyr179His", "rsid": null, "truth_category": "VUS", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": false, "expected_review_status": "NEEDS_CURATOR_REVIEW"},
+    {"variant_key": "chr17:43106487:A:C", "gene": "BRCA1", "hgvs_p": "p.Cys61Gly", "rsid": "rs28897672", "truth_category": "PATHOGENIC", "expected_qc_pass": true, "expected_rare_sas": true, "expected_experimental_coverage": true, "expected_review_status": "PATHOGENIC_CONTROL"}
+  ]
+}
